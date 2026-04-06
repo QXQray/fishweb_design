@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>臉書－登入</title>
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "background": "#f9f9f9",
+            "primary": "#000000",
+            "on-surface": "#1b1b1b",
+            "on-surface-variant": "#474747",
+            "surface-dim": "#dadada",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-low": "#f3f3f3",
+            "surface-container-highest": "#e2e2e2",
+            "outline": "#777777",
+            "outline-variant": "#c6c6c6"
+          },
+          borderRadius: {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          fontFamily: {
+            "headline": ["Public Sans"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+
+<body class="bg-background font-body text-on-surface">
+
+  <main class="min-h-screen flex flex-col md:flex-row items-center justify-center p-6 md:p-12 lg:p-24 gap-12 lg:gap-24">
+    
+    <div class="flex-1 max-w-xl space-y-12">
+      <div class="space-y-6">
+        <div class="w-20 h-20 rounded-full flex items-center justify-center overflow-hidden relative">
+            <img src="photo/1.png" alt="img1" class="w-full h-full object-cover">
+        </div>
+        
+        <h1 class="font-body text-5xl md:text-6xl font-extrabold tracking-tight text-primary leading-none">
+          探索你<span class="text-blue-600">真愛</span>的事物
+        </h1>
+        
+        <div class="grid grid-cols-2 gap-4 w-full">
+          <img src="photo/2.png" alt="img2" class="w-full h-full row-span-2 object-cover rounded-full">
+          <img src="photo/3.png" alt="img3" class="w-full h-full object-cover rounded-full">
+          <img src="photo/4.png" alt="img4" class="w-full h-full object-cover rounded-full">
+        </div>
+      </div>
+    </div>
+
+    <div class="hidden md:block self-stretch border-l-2 border-dashed border-outline-variant/70"></div>
+
+    <div class="w-full max-w-[600px]">
+      <div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_32px_64px_-12px_rgba(0,0,0,0.04)] border border-outline-variant/20">
+        <form class="space-y-4">
+        
+          <div class="space-y-1">
+            <span class="text-lg font-body text-on-surface font-semibold">登入 Facebook</span>
+          </div>
+
+          <div class="space-y-1">
+            <input class="w-full px-4 py-4 bg-surface-container-lowest border-b-2 border-outline rounded-full focus:border-primary transition-colors outline-none font-body text-on-surface placeholder:text-on-surface-variant/50" placeholder="電子郵件或手機號碼" type="text"/>
+          </div>
+          
+          <div class="space-y-1">
+            <input class="w-full px-4 py-4 bg-surface-container-lowest border-b-2 border-outline rounded-full focus:border-primary transition-colors outline-none font-body text-on-surface placeholder:text-on-surface-variant/50" placeholder="密碼" type="password"/>
+          </div>
+          
+          <button class="w-full py-4 bg-blue-600 text-white font-headline font-bold uppercase tracking-wider rounded-full hover:opacity-90 transition-opacity" type="submit">登入</button>
+
+          <div class="text-center py-2">
+            <a class="text-on-surface-variant text-sm hover:underline" href="#">忘記密碼？</a>
+          </div>
+          
+          <div class="flex items-center gap-4 py-2">
+            <div class="flex-1 h-px bg-outline-variant/40"></div>
+          </div>
+          
+          <div class="flex justify-center pt-2">
+            <button class="w-full py-3 bg-white text-blue-600 font-headline font-bold border border-blue-600 rounded-full hover:bg-surface-dim transition-colors" type="button">
+              建立新帳號
+            </button>
+          </div>
+
+          <div class="flex flex-row items-center justify-center gap-1 pt-1">
+            <img src="photo/5.png" alt="img5" class="w-16 h-16 object-cover rounded-lg">
+            <span class="text-sm font-body text-on-surface font-semibold">QXQray</span>
+          </div>
+
+        </form>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="bg-surface-container-low border-t border-outline-variant/20">
+    <div class="max-w-[980px] mx-auto px-4 py-8">
+      
+      <div class="flex flex-wrap gap-x-4 gap-y-2 mb-4">
+        <span class="text-xs font-body text-on-surface font-semibold">繁體中文（台灣）</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">法文（法國）</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">葡萄牙文（巴西）</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">義大利文</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">德文</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">西班牙文</span>
+        <div class="w-6 h-4 bg-surface-container-highest border border-outline-variant/40 flex items-center justify-center">
+          <span class="material-symbols-outlined text-[10px]" data-icon="add">＋</span>
+        </div>
+      </div>
+      
+      <div class="h-px bg-outline-variant/20 mb-4"></div>
+      
+      <div class="flex flex-wrap gap-x-4 gap-y-2 mb-8">
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">註冊</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">登入</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">即時通訊</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">輕量版臉書</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">影片</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">地點</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">遊戲</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">市集</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">美塔支付</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">美塔商店</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">美塔頭戴裝置</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">與美塔一起想像</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">照片牆</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">串文</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">募款活動</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">服務</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">投票資訊中心</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">隱私權政策</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">隱私中心</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">社團</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">關於</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">建立廣告</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">建立粉絲專頁</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">開發人員</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">工作機會</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">網站資料檔案</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">廣告偏好</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">使用條款</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">使用說明</span>
+        <span class="text-xs font-body text-on-surface-variant hover:underline cursor-pointer">聯絡上傳者與非用戶</span>
+      </div>
+      
+      <div class="text-xs font-body text-on-surface-variant">
+        臉書 QXQray 2026
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
